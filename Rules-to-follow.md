@@ -3,4 +3,4 @@ add a html page to partials and in the anchor tag, specify role="page-nav" href=
 eg.,
 ```html
 <a role="page-nav" href="/home" id="home">
-
+```
